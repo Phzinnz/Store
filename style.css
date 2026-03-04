@@ -1,0 +1,99 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    background: linear-gradient(135deg, #0044ff, #001f80);
+}
+
+/* HEADER */
+header {
+    background-color: #111;
+    color: white;
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+h1 {
+    font-size: 2.5em;
+}
+
+/* CARRINHO */
+#carrinho {
+    background-color: #222;
+    padding: 15px;
+    border-radius: 10px;
+    width: 250px;
+}
+
+#carrinho ul {
+    list-style: none;
+}
+
+#carrinho li {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 8px;
+}
+
+#carrinho button {
+    background: red;
+    border: none;
+    color: white;
+    cursor: pointer;
+    border-radius: 5px;
+    padding: 4px 8px;
+}
+
+/* BOTÕES GERAIS */
+button {
+    width: 140px;
+    height: 35px;
+    margin-top: 10px;
+    border-radius: 8px;
+    background-color: green;
+    color: white;
+    border: none;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    opacity: 0.8;
+}
+
+/* BOTÕES ESPECÍFICOS */
+#pagar {
+    background: green;
+}
+
+#limpar {
+    background: crimson;
+}
+
+/* PRODUTOS */
+#card {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+    padding: 40px;
+    text-align: center;
+}
+
+.produto {
+    background-color: white;
+    padding: 20px;
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+    transition: 0.3s;
+}
+
+.produto:hover {
+    transform: translateY(-5px);
+}
